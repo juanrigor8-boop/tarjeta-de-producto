@@ -1,0 +1,163 @@
+:root {
+    --primary-color: #2563eb;
+    --text-dark: #1f2937;
+    --text-light: #6b7280;
+    --bg-card: #ffffff;
+}
+
+.product-card {
+    width: 300px;
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden; /* Para que la imagen respete los bordes redondeados */
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Estado Hover: La tarjeta "levanta" */
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.product-image img {
+    width: 100%;
+    display: block;
+}
+
+.product-info {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column; /* Alineación vertical */
+    gap: 0.5rem; /* Espacio entre elementos */
+}
+
+.category {
+    font-size: 0.75rem;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    font-weight: bold;
+}
+
+.product-title {
+    font-size: 1.25rem;
+    color: var(--text-dark);
+    margin: 0;
+}
+
+.product-price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-dark);
+}
+
+.add-btn {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s;
+}
+
+.add-btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* =========================================
+   ESTILOS DEL FOOTER (CONTACTO)
+   ========================================= */
+.main-footer {
+    margin-top: 5rem;
+    background-color: #0d0f17; /* Ligeramente distinto al body para contraste */
+    border-top: 1px solid rgba(0, 242, 254, 0.1);
+    padding: 4rem 2rem 2rem;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap; /* Para que sea responsivo en móviles */
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+.footer-info h4 {
+    font-size: 1.5rem;
+    color: var(--text-main);
+    margin-bottom: 1rem;
+}
+
+.footer-info h4 span {
+    color: var(--neon-primary); /* Punto neón */
+}
+
+.footer-info p {
+    color: var(--text-muted);
+    max-width: 300px;
+}
+
+.footer-label {
+    display: block;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.15em;
+    color: var(--neon-primary);
+    margin-bottom: 1.2rem;
+    font-weight: 700;
+}
+
+.footer-links a {
+    display: block;
+    color: var(--text-main);
+    text-decoration: none;
+    margin-bottom: 0.8rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--neon-primary);
+}
+
+.social-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-link {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    border-color: var(--neon-primary);
+    background-color: rgba(0, 242, 254, 0.05);
+    color: var(--neon-primary);
+    box-shadow: 0 0 15px var(--neon-glow);
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 4rem auto 0;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    text-align: center;
+    color: #4b5563;
+    font-size: 0.85rem;
+}
